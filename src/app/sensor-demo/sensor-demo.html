@@ -1,0 +1,21 @@
+<div class="container">
+  <button (click)="requestPermission()">Activar sensores</button>
+
+  @if (sensorActive) {
+    <p class="active-message">
+      ✅ Sensores activados
+    </p>
+
+  }
+
+  <div 
+    class="ball" 
+    [ngStyle]="{ 'transform': 'translate(' + posX + 'px,' + posY + 'px)' }">
+  </div>
+
+  <p class="acc-values">
+    X: {{accX | number:'1.1-2'}} |
+    Y: {{accY | number:'1.1-2'}} |
+    Z: {{accZ | number:'1.1-2'}}
+  </p>
+</div>
